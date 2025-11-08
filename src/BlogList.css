@@ -1,0 +1,12 @@
+.blog-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.no-blogs {
+  text-align: center;
+  font-size: 18px;
+  color: gray;
+}
+

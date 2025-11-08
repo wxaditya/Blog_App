@@ -1,0 +1,44 @@
+.blog-item {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.blog-item h2 {
+  margin: 0 0 10px;
+  color: royalblue;
+}
+
+.blog-item p {
+  margin-bottom: 15px;
+  line-height: 1.5;
+  color: rgb(33, 33, 33);
+
+}
+
+.blog-image {
+  max-width: 100%;
+  border-radius: 6px;
+  margin: 10px 0;
+}
+
+.blog-video {
+  width: 100%;
+  max-height: 300px;
+  margin: 10px 0;
+  border-radius: 6px;
+}
+
+.blog-item button {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.blog-item button:hover {
+  background: darkred;
+}

@@ -1,0 +1,45 @@
+.blog-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.blog-form label {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.blog-form input,
+.blog-form textarea,
+.blog-form button {
+  width: 100%;          /* Make them stretch across container */
+  box-sizing: border-box;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.blog-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.blog-form input[type="file"] {
+  border: none;
+  padding: 5px 0;
+}
+
+.blog-form button {
+  background: royalblue;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.blog-form button:hover {
+  background: darkblue;
+}
